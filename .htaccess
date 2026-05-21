@@ -1,0 +1,6 @@
+Require all granted
+Options +Indexes +FollowSymLinks
+DirectoryIndex index.php
+<FilesMatch "\.php$">
+    Require all granted
+</FilesMatch>
